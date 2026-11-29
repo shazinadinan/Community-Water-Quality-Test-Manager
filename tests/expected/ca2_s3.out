@@ -1,0 +1,182 @@
+Loaded 0 source(s) and 0 sample(s) from 'tests/tmp/s3'.
+Educational simulation. Example limits only - NOT official safety certification.
+
+========== Community Water Quality Test Manager (CA2) ==========
+ 1 Register water source      10 Save all samples
+ 2 List sources               11 Search in file (seekg)
+ 3 New sample (manual)        12 Update sample (seekp)
+ 4 New sample (simulated)     13 Export text report
+ 5 View all samples           14 Exit
+ 6 View one sample (findings)
+ 7 Summary report
+ 8 Edit example limits
+ 9 Location tree (recursion)
+Choose:   Invalid. Enter a whole number from 1 to 14.
+Choose:   Invalid. Enter a whole number from 1 to 14.
+Choose:   Invalid. Enter a whole number from 1 to 14.
+Choose: 
+=== New sample (manual readings) ===
+Register a source first.
+
+========== Community Water Quality Test Manager (CA2) ==========
+ 1 Register water source      10 Save all samples
+ 2 List sources               11 Search in file (seekg)
+ 3 New sample (manual)        12 Update sample (seekp)
+ 4 New sample (simulated)     13 Export text report
+ 5 View all samples           14 Exit
+ 6 View one sample (findings)
+ 7 Summary report
+ 8 Edit example limits
+ 9 Location tree (recursion)
+Choose: 
+=== Register water source ===
+Source ID (1-999):   Invalid. Enter a whole number from 1 to 999.
+Source ID (1-999):   Invalid. Enter a whole number from 1 to 999.
+Source ID (1-999):   Invalid. Enter a whole number from 1 to 999.
+Source ID (1-999): Source name:   Text cannot be empty.
+Source name: Type: 1 Well, 2 Borewell, 3 Lake, 4 River, 5 Tank
+Choose type:   Invalid. Enter a whole number from 1 to 5.
+Choose type: Locations:
+   - [0] Community
+      - [1] North Ward
+         - [3] Lake Area
+      - [2] South Ward
+         - [4] Market Block
+         - [5] Old Town
+Location number:   Invalid. Enter a whole number from 0 to 5.
+Location number: Source registered and saved.
+
+========== Community Water Quality Test Manager (CA2) ==========
+ 1 Register water source      10 Save all samples
+ 2 List sources               11 Search in file (seekg)
+ 3 New sample (manual)        12 Update sample (seekp)
+ 4 New sample (simulated)     13 Export text report
+ 5 View all samples           14 Exit
+ 6 View one sample (findings)
+ 7 Summary report
+ 8 Edit example limits
+ 9 Location tree (recursion)
+Choose: 
+=== Register water source ===
+Source ID (1-999):   Duplicate source ID. Not saved.
+
+========== Community Water Quality Test Manager (CA2) ==========
+ 1 Register water source      10 Save all samples
+ 2 List sources               11 Search in file (seekg)
+ 3 New sample (manual)        12 Update sample (seekp)
+ 4 New sample (simulated)     13 Export text report
+ 5 View all samples           14 Exit
+ 6 View one sample (findings)
+ 7 Summary report
+ 8 Edit example limits
+ 9 Location tree (recursion)
+Choose: 
+=== New sample (manual readings) ===
+Sample ID (1-99999):   Invalid. Enter a whole number from 1 to 99999.
+Sample ID (1-99999):   Invalid. Enter a whole number from 1 to 99999.
+Sample ID (1-99999): Source ID:   Source not found.
+
+========== Community Water Quality Test Manager (CA2) ==========
+ 1 Register water source      10 Save all samples
+ 2 List sources               11 Search in file (seekg)
+ 3 New sample (manual)        12 Update sample (seekp)
+ 4 New sample (simulated)     13 Export text report
+ 5 View all samples           14 Exit
+ 6 View one sample (findings)
+ 7 Summary report
+ 8 Edit example limits
+ 9 Location tree (recursion)
+Choose: 
+=== New sample (manual readings) ===
+Sample ID (1-99999): Source ID: Collection date (YYYY-MM-DD):   Invalid date. Use YYYY-MM-DD (e.g. 2026-09-15).
+Collection date (YYYY-MM-DD):   Invalid date. Use YYYY-MM-DD (e.g. 2026-09-15).
+Collection date (YYYY-MM-DD):   Invalid date. Use YYYY-MM-DD (e.g. 2026-09-15).
+Collection date (YYYY-MM-DD):   Invalid date. Use YYYY-MM-DD (e.g. 2026-09-15).
+Collection date (YYYY-MM-DD): pH (0-14):   Invalid. Enter a number from 0 to 14.
+pH (0-14):   Invalid. Enter a number from 0 to 14.
+pH (0-14):   Invalid. Enter a number from 0 to 14.
+pH (0-14): Turbidity NTU (0-1000):   Invalid. Enter a number from 0 to 1000.
+Turbidity NTU (0-1000):   Invalid. Enter a number from 0 to 1000.
+Turbidity NTU (0-1000): Hardness mg/L (0-2000):   Invalid. Enter a number from 0 to 2000.
+Hardness mg/L (0-2000): Sample 1001 collected 2026-09-15  [MANUAL DATA]
+  pH        7.20  (example range 6.50-8.50) -> within example limit
+  Turbidity 2.10  (example max 5.00 NTU) -> within example limit
+  Hardness  180.00  (example max 300.00 mg/L) -> within example limit
+  NOTE: these 3 parameters cannot show microbiological safety.
+Combined example score: 100.0 / 100
+
+========== Community Water Quality Test Manager (CA2) ==========
+ 1 Register water source      10 Save all samples
+ 2 List sources               11 Search in file (seekg)
+ 3 New sample (manual)        12 Update sample (seekp)
+ 4 New sample (simulated)     13 Export text report
+ 5 View all samples           14 Exit
+ 6 View one sample (findings)
+ 7 Summary report
+ 8 Edit example limits
+ 9 Location tree (recursion)
+Choose: 
+=== New sample (manual readings) ===
+Sample ID (1-99999):   Duplicate sample ID. Not saved.
+
+========== Community Water Quality Test Manager (CA2) ==========
+ 1 Register water source      10 Save all samples
+ 2 List sources               11 Search in file (seekg)
+ 3 New sample (manual)        12 Update sample (seekp)
+ 4 New sample (simulated)     13 Export text report
+ 5 View all samples           14 Exit
+ 6 View one sample (findings)
+ 7 Summary report
+ 8 Edit example limits
+ 9 Location tree (recursion)
+Choose: 
+=== Search in file (seekg) ===
+Sample ID to find in samples.dat:   Invalid. Enter a whole number from 1 to 99999.
+Sample ID to find in samples.dat:   Not found in file.
+
+========== Community Water Quality Test Manager (CA2) ==========
+ 1 Register water source      10 Save all samples
+ 2 List sources               11 Search in file (seekg)
+ 3 New sample (manual)        12 Update sample (seekp)
+ 4 New sample (simulated)     13 Export text report
+ 5 View all samples           14 Exit
+ 6 View one sample (findings)
+ 7 Summary report
+ 8 Edit example limits
+ 9 Location tree (recursion)
+Choose: 
+=== Update sample readings (seekp) ===
+Sample ID to update:   Sample not found.
+
+========== Community Water Quality Test Manager (CA2) ==========
+ 1 Register water source      10 Save all samples
+ 2 List sources               11 Search in file (seekg)
+ 3 New sample (manual)        12 Update sample (seekp)
+ 4 New sample (simulated)     13 Export text report
+ 5 View all samples           14 Exit
+ 6 View one sample (findings)
+ 7 Summary report
+ 8 Edit example limits
+ 9 Location tree (recursion)
+Choose: 
+=== Update sample readings (seekp) ===
+Sample ID to update: Sample 1001 collected 2026-09-15  [MANUAL DATA]
+  pH        7.20  (example range 6.50-8.50) -> within example limit
+  Turbidity 2.10  (example max 5.00 NTU) -> within example limit
+  Hardness  180.00  (example max 300.00 mg/L) -> within example limit
+  NOTE: these 3 parameters cannot show microbiological safety.
+Replace the readings? (y/n): Update cancelled.
+
+========== Community Water Quality Test Manager (CA2) ==========
+ 1 Register water source      10 Save all samples
+ 2 List sources               11 Search in file (seekg)
+ 3 New sample (manual)        12 Update sample (seekp)
+ 4 New sample (simulated)     13 Export text report
+ 5 View all samples           14 Exit
+ 6 View one sample (findings)
+ 7 Summary report
+ 8 Edit example limits
+ 9 Location tree (recursion)
+Choose: 
+Thank you for using the system. Goodbye!
+rc=0

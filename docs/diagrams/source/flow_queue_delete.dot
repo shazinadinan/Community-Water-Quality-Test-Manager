@@ -1,0 +1,7 @@
+digraph G { rankdir=LR; fontname="Helvetica"; nodesep=0.35; ranksep=0.4;
+node [fontname="Helvetica", fontsize=10, shape=record, style=filled, fillcolor="#F5F5F5", color="#666666"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
+H [label="head", shape=plaintext, style=""]; T [label="tail", shape=plaintext, style=""];
+n1 [label="{id 1002 | date 2026-09-16 | next}"]; n2 [label="{id 1003 | date 2026-09-17 | next}"]; nul [label="nullptr", shape=plaintext, style=""];
+H->n1; n1->n2; n2->nul; T->n2 [constraint=false];
+note [shape=note, label="enqueue(): new node at the tail\ndequeue(): take the node at the head, then delete it\n(first in, first out). ~PendingQueue() deletes all nodes.", fillcolor="#FFF2CC"];
+}

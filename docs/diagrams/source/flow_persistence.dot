@@ -1,0 +1,9 @@
+digraph G { rankdir=LR; fontname="Helvetica"; nodesep=0.3; ranksep=0.45;
+node [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", fillcolor="#EEEEEE", color="#777777"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
+subgraph cluster_save { label="Save a new sample"; style=dashed; color="#999999";
+ s1 [label="WaterSample object\n(has std::string)"]; s2 [label="toRecord()\nplain SampleRecord (56 bytes)"]; s3 [label="ofstream, ios::app | ios::binary\nwrite() at end of samples.dat", fillcolor="#DDEBF7"]; s1->s2->s3; }
+subgraph cluster_load { label="Load at program start"; style=dashed; color="#999999";
+ l1 [label="ifstream, ios::binary\nread() record after record", fillcolor="#DDEBF7"]; l2 [label="WaterSample(const SampleRecord&)"]; l3 [label="evaluate(); store in samples[]"]; l1->l2->l3; }
+subgraph cluster_search { label="Search / update by position"; style=dashed; color="#999999";
+ f1 [label="record count =\nfile size / 56"]; f2 [label="seekg(i x 56)\nread record i; compare sampleId", fillcolor="#DDEBF7"]; f3 [label="found at index i"]; f4 [label="update: fstream in|out|binary\nseekp(i x 56); write() new record", fillcolor="#DDEBF7"]; f1->f2->f3->f4; }
+}

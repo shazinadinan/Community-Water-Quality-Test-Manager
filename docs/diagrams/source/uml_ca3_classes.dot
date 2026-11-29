@@ -1,0 +1,14 @@
+digraph G { rankdir=TB; fontname="Helvetica"; nodesep=0.45;
+node [shape=record, fontname="Helvetica", fontsize=10, style=filled, fillcolor="#F5F5F5", color="#666666"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
+Src [label="{WaterSource|- id, locationIndex : int\l- name : string\l- type : SourceType\l|+ create(...), getters, display()\l}"];
+Smp [label="{WaterSample  (key = sampleId)|- sampleId, sourceId : int\l- collectionDate : string\l- ph, turbidity, hardness : double\l- status : SampleStatus\l- simulated : bool\l- totalSamples, liveObjects : int «static»\l|+ constructors, ~WaterSample()  (CA2)\l+ setReadings(), evaluate(), display(), displayFindings()\l+ toRecord() : SampleRecord\l«CA3» + operator==(const WaterSample\&) : bool\l«CA3» + operator\<(const WaterSample\&) : bool\l«CA3» + operator!() : bool\l«CA3» + operator double() : double  (class to basic type)\l«CA3» friend operator\<\<(ostream\&, const WaterSample\&)\l«CA3» friend operator\>\>(istream\&, WaterSample\&)\l}"];
+Q [label="{PendingQueue|- head, tail : SampleNode*\l- count : int\l|+ enqueue(id, src, date) : bool\l+ dequeue(SampleNode\&) : bool\l+ contains(id), size(), display()\l+ ~PendingQueue()  frees every node\l}"];
+N [label="{SampleNode «self-referential»|id, sourceId : int\ldate : string\lnext : SampleNode*\l}"];
+Rec [label="{SampleRecord / SourceRecord «structs»|56 and 44 bytes (CA2)\l}"];
+Aud [label="{SampleAuditor «friend class»}"]; Fr [label="{combinedScore() «friend function»}", style="dashed,filled"];
+Src -> Smp [arrowhead=none, taillabel="1", headlabel="0..*", label="sourceId"];
+Q -> N [arrowhead=diamond, label="owns 0..*"]; N -> N [arrowhead=open, label="next"];
+Q -> Smp [style=dashed, arrowhead=open, label="processPending() creates a sample"];
+Smp -> Rec [style=dashed, arrowhead=open, label="toRecord() / constructor"];
+Aud -> Smp [style=dashed, arrowhead=open]; Fr -> Smp [style=dashed, arrowhead=open];
+}

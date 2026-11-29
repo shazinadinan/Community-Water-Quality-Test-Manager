@@ -1,0 +1,9 @@
+digraph G { rankdir=TB; fontname="Helvetica"; node [shape=plaintext, fontname="Helvetica", fontsize=10];
+A [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5"><tr><td colspan="9" bgcolor="#DDEBF7"><b>SampleRecord: one record = 56 bytes (samples.dat)</b></td></tr>
+<tr><td>sampleId<br/>int<br/>bytes 0-3</td><td>sourceId<br/>int<br/>bytes 4-7</td><td>date[11]<br/>char<br/>bytes 8-18</td><td bgcolor="#EEEEEE">padding<br/>19-23</td><td>ph<br/>double<br/>24-31</td><td>turbidity<br/>double<br/>32-39</td><td>hardness<br/>double<br/>40-47</td><td>status<br/>int<br/>48-51</td><td>simulated<br/>int<br/>52-55</td></tr></table>>];
+B [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5"><tr><td colspan="4" bgcolor="#DDEBF7"><b>SourceRecord: one record = 44 bytes (sources.dat)</b></td></tr>
+<tr><td>id<br/>int<br/>bytes 0-3</td><td>name[32]<br/>char<br/>bytes 4-35</td><td>type<br/>int<br/>36-39</td><td>locationIndex<br/>int<br/>40-43</td></tr></table>>];
+C [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5"><tr><td colspan="3" bgcolor="#DDEBF7"><b>samples.dat with 3 samples = 168 bytes</b></td></tr>
+<tr><td>record #0<br/>offset 0</td><td>record #1<br/>offset 56</td><td>record #2<br/>offset 112</td></tr><tr><td colspan="3">offset of record i = i x 56   (used by seekg and seekp)</td></tr></table>>];
+A->B->C [style=invis];
+}

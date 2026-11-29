@@ -1,0 +1,7 @@
+digraph G { rankdir=TB; fontname="Helvetica"; nodesep=0.3; ranksep=0.4;
+node [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", fillcolor="#EEEEEE", color="#777777"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
+a [label="WaterSample::evaluate()"]; b [label="WaterTest* tests[3] =\n{ new PHTest, new TurbidityTest,\nnew HardnessTest }", fillcolor="#FFF2CC"];
+c [label="for each test:\ntests[i]->evaluate(*this)\n(virtual call: the right class is\nchosen at run time = late binding)", fillcolor="#DDEBF7"];
+d [label="Finding\n(parameter, value, limit text,\nattention yes/no)"]; e [label="any attention?\nstatus = ATTENTION\nelse TESTED"]; f [label="delete tests[i]\n(virtual destructor runs\nderived then base destructor)", fillcolor="#FCE4D6"];
+a->b->c->d->e->f;
+}

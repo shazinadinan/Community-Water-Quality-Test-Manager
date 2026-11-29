@@ -1,0 +1,3 @@
+Water Quality Test Manager - text report (educational, example limits)
+1001,1,NEEDS ATTENTION
+1002,1,NEEDS ATTENTION

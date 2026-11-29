@@ -1,0 +1,12 @@
+digraph G { rankdir=TB; fontname="Helvetica"; nodesep=0.3; ranksep=0.35;
+node [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", fillcolor="#EEEEEE", color="#777777"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
+start [label="Start", shape=oval]; init [label="Read --seed, --data; create data folder\nloadAll() (sources.dat, samples.dat)", shape=parallelogram];
+menu [label="Show menu, read choice (1-18)", shape=parallelogram]; sw [label="choice", shape=diamond];
+g1 [label="1-9: CA1/CA2 features\n(register, add sample, view, summary,\nlimits, location tree)"]; g2 [label="10-13: files\nsave all, seekg search,\nseekp update (operator >>), report", fillcolor="#DDEBF7"];
+g3 [label="14 Collect sample\nenqueue into PendingQueue\n(linked list, max 20)", fillcolor="#E2F0D9"]; g4 [label="15 Process next pending\ndequeue oldest -> createSample()", fillcolor="#E2F0D9"];
+g5 [label="16 Delete sample\ntype YES -> remove -> rewrite file", fillcolor="#FCE4D6"]; g6 [label="17 Compare two samples\n==, <, !, (double)", fillcolor="#E2F0D9"];
+ev [label="createSample(): readings (manual or rand())\nWaterSample::evaluate()\n-> WaterTest* tests[3] (virtual evaluate)\nsave record, show findings", fillcolor="#FFF2CC"];
+q [label="choice == 18\n(Exit) ?", shape=diamond]; end [label="Thank you ... Goodbye!\nEnd", shape=oval];
+start->init->menu->sw; sw->g1 [label="1-9"]; sw->g2 [label="10-13"]; sw->g3 [label="14"]; sw->g4 [label="15"]; sw->g5 [label="16"]; sw->g6 [label="17"];
+g4->ev; g1->q; g2->q; g3->q; ev->q; g5->q; g6->q; q->menu [label="No"]; q->end [label="Yes"];
+}

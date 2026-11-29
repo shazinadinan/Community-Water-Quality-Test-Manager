@@ -1,0 +1,16 @@
+digraph G { rankdir=TB; fontname="Helvetica"; nodesep=0.45;
+node [shape=record, fontname="Helvetica", fontsize=10, style=filled, fillcolor="#F5F5F5", color="#666666"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
+Src [label="{WaterSource|- id : int\l- name : string\l- type : SourceType\l- locationIndex : int\l|+ create(id, name, type, loc)\l+ getId(), getName(), getType()  «inline»\l+ display()  «non-inline»\l}"];
+Smp [label="{WaterSample  (main entity, key = sampleId)|- sampleId, sourceId : int\l- collectionDate : string\l- ph, turbidity, hardness : double\l- status : SampleStatus\l- simulated : bool\l- totalSamples : int  «static»\l- liveObjects : int  «static»\l|«CA2» + WaterSample()  default\l«CA2» + WaterSample(id, src=0, date, p, t, h)  parameterized + default arguments\l«CA2» + WaterSample(const WaterSample\&)  copy\l«CA2» + explicit WaterSample(const SampleRecord\&)  from file\l«CA2» + ~WaterSample()  destructor\l+ setReadings(...) : WaterSample\&  «this»\l+ evaluate(), display(), displayFindings()\l«CA2» + toRecord() : SampleRecord\l+ getTotalSamples(), getLiveObjects()  «static»\l}"];
+Rec [label="{SampleRecord «struct, 56 bytes»|sampleId, sourceId : int\ldate[11] : char\lph, turbidity, hardness : double\lstatus, simulated : int\l}"];
+Rec2 [label="{SourceRecord «struct, 44 bytes»|id : int\lname[32] : char\ltype, locationIndex : int\l}"];
+Lim [label="{Limits «struct»|phMin, phMax\lturbidityMax, hardnessMax\l}"];
+Sum [label="{SummaryTable|- sum[6][3] : double\l- count[6] : int\l|+ add(), print()\l}"];
+Aud [label="{SampleAuditor «friend class»}"];
+Fr [label="{combinedScore() «friend function»}", style="dashed,filled"];
+Src -> Smp [arrowhead=none, taillabel="1", headlabel="0..*", label="sourceId"];
+Smp -> Rec [style=dashed, arrowhead=open, label="toRecord() / constructor"];
+Src -> Rec2 [style=dashed, arrowhead=open, label="saved as"];
+Smp -> Lim [style=dashed, arrowhead=open, label="evaluate()"];
+Sum -> Smp [style=dashed, arrowhead=open, label="reads"]; Aud -> Smp [style=dashed, arrowhead=open]; Fr -> Smp [style=dashed, arrowhead=open];
+}

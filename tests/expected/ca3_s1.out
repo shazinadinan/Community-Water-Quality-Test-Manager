@@ -1,0 +1,284 @@
+Loaded 0 source(s) and 0 sample(s) from 'tests/tmp/ca3'.
+Educational simulation. Example limits only - NOT official safety certification.
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Register water source ===
+Source ID (1-999): Source name: Type: 1 Well, 2 Borewell, 3 Lake, 4 River, 5 Tank
+Choose type: Locations:
+   - [0] Community
+      - [1] North Ward
+         - [3] Lake Area
+      - [2] South Ward
+         - [4] Market Block
+         - [5] Old Town
+Location number: Source registered and saved.
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== New sample (manual readings) ===
+Sample ID (1-99999): Source ID: Collection date (YYYY-MM-DD): pH (0-14): Turbidity NTU (0-1000): Hardness mg/L (0-2000): Sample 1001 collected 2026-09-15  [MANUAL DATA]
+  pH            7.20  (example range 6.5-8.5) -> within example limit
+  Turbidity     2.10  (example max 5.0 NTU) -> within example limit
+  Hardness    180.00  (example max 300 mg/L) -> within example limit
+  Parameter results: 0 of 3 flagged.
+  Overall educational indicator: no flagged parameter among these 3 (NOT a safety certificate; microbiological safety is not tested here).
+Combined example score: 100.0 / 100
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Collect sample (add to pending queue) ===
+Sample ID (1-99999): Source ID: Collection date (YYYY-MM-DD): Queued. Pending samples: 1
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Collect sample (add to pending queue) ===
+Sample ID (1-99999):   Duplicate sample ID. Not queued.
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Collect sample (add to pending queue) ===
+Sample ID (1-99999): Source ID: Collection date (YYYY-MM-DD): Queued. Pending samples: 2
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Process next pending sample ===
+Pending queue:
+  sample 1002 from source 1 on 2026-09-16
+  sample 1003 from source 1 on 2026-09-17
+Testing sample 1002. 1 = enter readings, 2 = simulate
+Choose: Scenario: 1 Typical, 2 After heavy rain, 3 Hard-water area, 4 Fully random
+Choose scenario:   (values generated with rand(); they are NOT measurements)
+Sample 1002 collected 2026-09-16  [SIMULATED DATA]
+  pH            8.00  (example range 6.5-8.5) -> within example limit
+  Turbidity     5.50  (example max 5.0 NTU) -> REQUIRES ATTENTION
+  Hardness    160.00  (example max 300 mg/L) -> within example limit
+  Parameter results: 1 of 3 flagged.
+  Overall educational indicator: ATTENTION NEEDED (NOT a safety certificate; microbiological safety is not tested here).
+Combined example score: 97.0 / 100
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Process next pending sample ===
+Pending queue:
+  sample 1003 from source 1 on 2026-09-17
+Testing sample 1003. 1 = enter readings, 2 = simulate
+Choose: pH (0-14): Turbidity NTU (0-1000): Hardness mg/L (0-2000): Sample 1003 collected 2026-09-17  [MANUAL DATA]
+  pH            6.00  (example range 6.5-8.5) -> REQUIRES ATTENTION
+  Turbidity     8.00  (example max 5.0 NTU) -> REQUIRES ATTENTION
+  Hardness    350.00  (example max 300 mg/L) -> REQUIRES ATTENTION
+  Parameter results: 3 of 3 flagged.
+  Overall educational indicator: ATTENTION NEEDED (NOT a safety certificate; microbiological safety is not tested here).
+Combined example score: 69.5 / 100
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Compare two samples (operators == and <) ===
+First sample ID: Second sample ID: Sample 1001 (src 1, 2026-09-15, pH 7.2, turb 2.1, hard 180.0)
+Sample 1003 (src 1, 2026-09-17, pH 6.0, turb 8.0, hard 350.0)
+Same sample? no
+Scores (example indicator): 100.0 and 69.5
+Second (or equal) has the lower example score.
+Second sample is flagged (unary operator !).
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Update sample readings (seekp) ===
+Sample ID to update: Sample 1001 collected 2026-09-15  [MANUAL DATA]
+  pH            7.20  (example range 6.5-8.5) -> within example limit
+  Turbidity     2.10  (example max 5.0 NTU) -> within example limit
+  Hardness    180.00  (example max 300 mg/L) -> within example limit
+  Parameter results: 0 of 3 flagged.
+  Overall educational indicator: no flagged parameter among these 3 (NOT a safety certificate; microbiological safety is not tested here).
+Replace the readings? (y/n): New readings (pH turbidity hardness, e.g. 7.1 2.5 150):   Invalid. Enter exactly three numbers: pH 0-14, turbidity 0-1000, hardness 0-2000.
+New readings (pH turbidity hardness, e.g. 7.1 2.5 150):   Invalid. Enter exactly three numbers: pH 0-14, turbidity 0-1000, hardness 0-2000.
+New readings (pH turbidity hardness, e.g. 7.1 2.5 150):   Invalid. Enter exactly three numbers: pH 0-14, turbidity 0-1000, hardness 0-2000.
+New readings (pH turbidity hardness, e.g. 7.1 2.5 150): Record #0 overwritten in file.
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Delete sample ===
+Sample ID to delete: Sample 1002 (src 1, 2026-09-16, pH 8.00, turb 5.50, hard 160.00)
+Type YES (capital letters) to delete permanently: Delete cancelled.
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Delete sample ===
+Sample ID to delete: Sample 1002 (src 1, 2026-09-16, pH 8.00, turb 5.50, hard 160.00)
+Type YES (capital letters) to delete permanently: Deleted and file rewritten.
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== All samples ===
+  1001 | src   1 | 2026-09-15 | pH  7.1 | Turb   2.5 | Hard    150 | TESTED
+  1003 | src   1 | 2026-09-17 | pH  6.0 | Turb   8.0 | Hard    350 | NEEDS ATTENTION
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Summary report ===
+Samples created so far (static counter): 3
+Sample objects alive in memory (static counter): 50
+Parameter tests reviewed this session (static counter): 12
+Samples waiting in pending queue: 0
+Readings requiring attention: 1 of 2
+
+Averages by source type:
+Type          N      pH      Turb      Hard
+Well          2    6.55      5.25    250.00
+
+Reminder: educational simulation, not a drinking-water certificate.
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: Saved 2 sample(s) to tests/tmp/ca3/samples.dat.
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: Text report written to tests/tmp/ca3/report.txt.
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+Thank you for using the system. Goodbye!
+rc=0

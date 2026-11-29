@@ -1,0 +1,98 @@
+Loaded 1 source(s) and 2 sample(s) from 'tests/tmp/ca3'.
+Educational simulation. Example limits only - NOT official safety certification.
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== All samples ===
+  1001 | src   1 | 2026-09-15 | pH  7.1 | Turb   2.5 | Hard    150 | TESTED
+  1003 | src   1 | 2026-09-17 | pH  6.0 | Turb   8.0 | Hard    350 | NEEDS ATTENTION
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Search in file (seekg) ===
+Sample ID to find in samples.dat: Found at record #1 (byte offset 56):
+  1003 | src   1 | 2026-09-17 | pH  6.0 | Turb   8.0 | Hard    350 | NEEDS ATTENTION
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Search in file (seekg) ===
+Sample ID to find in samples.dat:   Not found in file.
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Process next pending sample ===
+No pending samples.
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+=== Summary report ===
+Samples created so far (static counter): 2
+Sample objects alive in memory (static counter): 50
+Parameter tests reviewed this session (static counter): 0
+Samples waiting in pending queue: 0
+Readings requiring attention: 1 of 2
+
+Averages by source type:
+Type          N      pH      Turb      Hard
+Well          2    6.55      5.25    250.00
+
+Reminder: educational simulation, not a drinking-water certificate.
+
+========== Community Water Quality Test Manager (CA3) ==========
+ 1 Register water source       10 Save all samples
+ 2 List sources                11 Search in file (seekg)
+ 3 New sample (manual)         12 Update sample (seekp)
+ 4 New sample (simulated)      13 Export text report
+ 5 View all samples            14 Collect sample -> pending queue
+ 6 View one sample (findings)  15 Process pending sample
+ 7 Summary report              16 Delete sample (confirm)
+ 8 Edit example limits         17 Compare two samples
+ 9 Location tree (recursion)   18 Exit
+Choose: 
+Thank you for using the system. Goodbye!
+rc=0

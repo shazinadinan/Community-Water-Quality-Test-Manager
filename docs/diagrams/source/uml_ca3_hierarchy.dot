@@ -1,0 +1,10 @@
+digraph G { rankdir=BT; fontname="Helvetica"; nodesep=0.4;
+node [shape=record, fontname="Helvetica", fontsize=10, style=filled, fillcolor="#F5F5F5", color="#666666"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
+WT [label="{«abstract» WaterTest|# name : string\l- testsCompleted : int «static»\l|+ evaluate(const WaterSample\&) : Finding «pure virtual»\l+ describe() : string «virtual»\l+ ~WaterTest() «virtual»\l+ markCompleted(), getTestsCompleted() «static»\l}"];
+CT [label="{«abstract» ChemicalTest|# unit : string\l}"]; PT [label="{«abstract» PhysicalTest|# unit : string\l}"];
+PH [label="{PHTest|+ evaluate() «override»\l+ describe() «override»\l}"]; HT [label="{HardnessTest|+ evaluate() «override»\l+ describe() «override»\l}"]; TT [label="{TurbidityTest|+ evaluate() «override»\l+ describe() «override»\l}"];
+CT -> WT [arrowhead=empty]; PT -> WT [arrowhead=empty]; PH -> CT [arrowhead=empty]; HT -> CT [arrowhead=empty]; TT -> PT [arrowhead=empty];
+F [label="{Finding «struct»|parameter : string\lvalue : double\llimitText : string\lattention : bool\l}"];
+S [label="{WaterSample|evaluate() creates PHTest, TurbidityTest, HardnessTest\lwith new and keeps them as WaterTest*\l}", fillcolor="#DDEBF7"];
+S -> WT [style=dashed, arrowhead=open, label="uses WaterTest* (polymorphism)"]; WT -> F [style=dashed, arrowhead=open, label="returns"];
+}

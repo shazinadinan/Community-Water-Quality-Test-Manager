@@ -1,0 +1,7 @@
+digraph G { rankdir=TB; fontname="Helvetica"; nodesep=0.3; ranksep=0.3;
+node [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", fillcolor="#EEEEEE", color="#777777"]; edge [fontname="Helvetica", fontsize=9, color="#555555"];
+a [label="deleteSample(): read sample ID"]; b [label="found?", shape=diamond]; c [label="show sample with operator <<\nask: type YES (capital letters)"]; d [label="answer == \"YES\" ?", shape=diamond];
+e [label="move later samples one place up\nsampleCount--"]; f [label="rewriteAllSamples()\n(ios::trunc, write every sample)", fillcolor="#DDEBF7"]; g [label="logEvent(...)\n\"Deleted and file rewritten.\""];
+n1 [label="\"Sample not found.\"", fillcolor="#FCE4D6"]; n2 [label="\"Delete cancelled.\"\nnothing changes", fillcolor="#FCE4D6"];
+a->b; b->c [label="yes"]; b->n1 [label="no"]; c->d; d->e [label="yes"]; d->n2 [label="no (yes, no, YES , ...)"]; e->f->g;
+}
